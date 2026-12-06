@@ -1,6 +1,6 @@
 # Why Did I Reboot
 
-A small Windows app that answers one question: **why did this PC restart?**
+A small Windows app by [Bashful Buck](https://bashfulbuck.dev/why-did-i-reboot/) that answers one question: **why did this PC restart?**
 
 It reads the Windows event log and shows one plain-English card per restart: Windows Update, a person or an app asking for it, a blue screen (with the STOP code, the driver the crash dump points to, and the dump file), a power cut, a forced power-off, or a sleep/wake cycle.
 
@@ -21,7 +21,7 @@ The app checks this page for new versions when it starts (you can turn that off 
 - Crash tools: open the dump in WinDbg, search the web for the crash, or ask an AI chat service (ChatGPT, Copilot, Perplexity or Claude) with WinDbg's analysis attached.
 - Updates installed before a restart, with descriptions and links to Microsoft's KB articles.
 - Filters, search, light and dark themes.
-- Export as an HTML, text or CSV report, or as a .zip that carries the crash dumps so the report can be opened and analysed on another PC.
+- Export as a .zip that carries the crash dumps (the default), so the report can be opened and analysed on another PC, or as an HTML, text or CSV report.
 - Reads another Windows installation's logs (a second drive or a copied Windows folder).
 
 ## Privacy
@@ -34,4 +34,6 @@ Found a wrong explanation or a bug? [Open an issue](https://github.com/WelFedTed
 
 ---
 
-Why Did I Reboot is free to download and use. It is not open source; the source code is not published. Copyright © 2026 WelFedTed. All rights reserved.
+Why Did I Reboot is free to download and use. It is not open source; the source code is not published. © 2026 Bashful Buck. All rights reserved.
+
+It is built on Microsoft .NET 8 and WPF, which come inside the exe under the MIT License. Their notices and license texts are in the app under Settings → *Third-party software and licenses*.
