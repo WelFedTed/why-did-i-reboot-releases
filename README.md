@@ -42,6 +42,6 @@ Found a wrong explanation or a bug? [Open an issue](https://github.com/WelFedTed
 
 ---
 
-Why Did I Reboot is free to download and use. It is not open source; the source code is not published. © 2026 Bashful Buck. All rights reserved.
+Why Did I Reboot is not open source; the source code is not published. © 2026 Bashful Buck. All rights reserved.
 
 It is built on Microsoft .NET 8 and WPF, which come inside the exe under the MIT License. Their notices and license texts are in the app under Settings → *Third-party software and licenses*.
