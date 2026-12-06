@@ -24,6 +24,14 @@ The app checks this page for new versions when it starts (you can turn that off 
 - Export as a .zip that carries the crash dumps (the default), so the report can be opened and analysed on another PC, or as an HTML, text or CSV report.
 - Reads another Windows installation's logs (a second drive or a copied Windows folder).
 
+An expanded blue screen card, with the driver the crash dump points to, the log records behind it, and the crash tools:
+
+![expanded blue screen card](docs/blue-screen.png)
+
+A Windows Update restart with the updates installed before it:
+
+![installed updates on a Windows Update card](docs/windows-update.png)
+
 ## Privacy
 
 Everything is read and analysed on your PC; there is no telemetry and no account. The app connects to the internet only to check this page for updates, and when you click something that opens a web page (Microsoft's reference pages, a web search, a chat service) or installs WinDbg.
