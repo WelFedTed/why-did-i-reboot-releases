@@ -8,9 +8,14 @@ It reads the Windows event log and shows one plain-English card per restart: Win
 
 ## Download
 
-Get **why-did-i-reboot.exe** from the [latest release](https://github.com/WelFedTed/why-did-i-reboot-releases/releases/latest). It is a single file that runs on any 64-bit Windows 10 or 11 PC with nothing else installed. (Releases also list *WhyDidIReboot.exe*: the same file under its old name, for copies of 0.15.0 to update from.) No installer and no admin rights are needed. Some crash dumps can only be read as administrator, and the shield button in the app restarts it that way when you need it.
+From the [latest release](https://github.com/WelFedTed/why-did-i-reboot-releases/releases/latest), get either:
 
-The app checks this page for new versions when it starts (you can turn that off in Settings), and **Update now** in Settings downloads the new version, verifies it and restarts.
+- **why-did-i-reboot-setup.exe** to install it: it adds the app to the Start menu and to Settings → Apps → Installed apps, where you can uninstall it. It installs for your account only, so no admin rights are needed.
+- **why-did-i-reboot.exe** to run it without installing: a single file that runs from anywhere, such as Downloads or a USB stick.
+
+Both run on any 64-bit Windows 10 or 11 PC with nothing else installed. (Releases also list *WhyDidIReboot.exe*: the same file as why-did-i-reboot.exe under its old name, for copies of 0.15.0 to update from.) Some crash dumps can only be read as administrator, and the shield button in the app restarts it that way when you need it.
+
+The app checks this page for new versions when it starts (you can turn that off in Settings), and **Update now** in Settings downloads the new version, verifies it and restarts. That works the same for an installed copy.
 
 **Coming from a version older than 0.15.0?** Those look for updates in a location that no longer exists. Download the latest release here once; it updates itself from then on.
 
